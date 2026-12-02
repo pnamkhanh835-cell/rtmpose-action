@@ -1,0 +1,28 @@
+name,group,model,family,input_size,bbox,flip,AP,AP .5,AP .75,AP (M),AP (L),AR,ref_ap,eval_seconds,log
+hm_res50_gt,E0_baseline_vs_rtmpose,hm_res50,heatmap (SimpleBaseline),256x192,gt,True,0.736833,0.925276,0.815221,0.707725,0.780041,0.767979,0.718,113.0,logs\coco\hm_res50_gt.log
+hm_hrnet_w32_gt,E0_baseline_vs_rtmpose,hm_hrnet_w32,heatmap (HRNet),256x192,gt,True,0.771064,0.935936,0.846915,0.742993,0.811569,0.796694,0.746,120.9,logs\coco\hm_hrnet_w32_gt.log
+simcc_res50_gt,E0_baseline_vs_rtmpose,simcc_res50,SimCC (ResNet-50),256x192,gt,True,0.739393,0.925198,0.812762,0.714702,0.77968,0.773347,0.721,91.9,logs\coco\simcc_res50_gt.log
+rtmpose_t_gt,E0_baseline_vs_rtmpose,rtmpose_t,RTMPose,256x192,gt,True,0.696669,0.905667,0.775339,0.673426,0.738531,0.725488,0.682,52.7,logs\coco\rtmpose_t_gt.log
+rtmpose_s_gt,E0_baseline_vs_rtmpose,rtmpose_s,RTMPose,256x192,gt,True,0.733161,0.916807,0.808136,0.709203,0.776202,0.76176,0.716,77.7,logs\coco\rtmpose_s_gt.log
+rtmpose_m_gt,E0_baseline_vs_rtmpose,rtmpose_m,RTMPose,256x192,gt,True,0.766062,0.926657,0.840183,0.73835,0.812335,0.790948,0.746,146.0,logs\coco\rtmpose_m_gt.log
+rtmpose_l_gt,E0_baseline_vs_rtmpose,rtmpose_l,RTMPose,256x192,gt,True,0.776907,0.936366,0.849687,0.751856,0.824353,0.802031,0.758,152.6,logs\coco\rtmpose_l_gt.log
+rtmpose_m_gt_noflip,E2_flip_test,rtmpose_m,RTMPose,256x192,gt,False,0.75888,0.926206,0.829908,0.73311,0.80447,0.785028,0.746,115.3,logs\coco\rtmpose_m_gt_noflip.log
+simcc_res50_gt_noflip,E2_flip_test,simcc_res50,SimCC (ResNet-50),256x192,gt,False,0.723766,0.914629,0.800886,0.700878,0.764748,0.760784,0.721,108.5,logs\coco\simcc_res50_gt_noflip.log
+hm_hrnet_w32_gt_noflip,E2_flip_test,hm_hrnet_w32,heatmap (HRNet),256x192,gt,False,0.757834,0.926118,0.83537,0.730945,0.804901,0.787028,0.746,131.4,logs\coco\hm_hrnet_w32_gt_noflip.log
+rtmpose_t_det,E3_bbox_source,rtmpose_t,RTMPose,256x192,det,True,0.683655,0.886143,0.761289,0.657691,0.740811,0.740712,0.682,1768.5,logs\coco\rtmpose_t_det.log
+rtmpose_m_det,E3_bbox_source,rtmpose_m,RTMPose,256x192,det,True,0.750995,0.906809,0.821626,0.7201,0.813698,0.802755,0.746,2135.5,logs\coco\rtmpose_m_det.log
+hm_hrnet_w32_det,E3_bbox_source,hm_hrnet_w32,heatmap (HRNet),256x192,det,True,0.754803,0.913829,0.827038,0.722672,0.816182,0.809792,0.746,65598.1,logs\coco\hm_hrnet_w32_det.log
+hm_res50_gt,E0_baseline_vs_rtmpose,hm_res50,heatmap (SimpleBaseline),256x192,gt,True,0.736833,0.925276,0.815221,0.707725,0.780041,0.767979,0.718,90.5,logs\coco\hm_res50_gt.log
+hm_hrnet_w32_gt,E0_baseline_vs_rtmpose,hm_hrnet_w32,heatmap (HRNet),256x192,gt,True,0.771064,0.935936,0.846915,0.742993,0.811569,0.796694,0.746,155.1,logs\coco\hm_hrnet_w32_gt.log
+simcc_res50_gt,E0_baseline_vs_rtmpose,simcc_res50,SimCC (ResNet-50),256x192,gt,True,0.739393,0.925198,0.812762,0.714702,0.77968,0.773347,0.721,105.3,logs\coco\simcc_res50_gt.log
+rtmpose_t_gt,E0_baseline_vs_rtmpose,rtmpose_t,RTMPose,256x192,gt,True,0.696669,0.905667,0.775339,0.673426,0.738531,0.725488,0.682,63.7,logs\coco\rtmpose_t_gt.log
+rtmpose_s_gt,E0_baseline_vs_rtmpose,rtmpose_s,RTMPose,256x192,gt,True,0.733161,0.916807,0.808136,0.709203,0.776202,0.76176,0.716,88.1,logs\coco\rtmpose_s_gt.log
+rtmpose_m_gt,E0_baseline_vs_rtmpose,rtmpose_m,RTMPose,256x192,gt,True,0.766062,0.926657,0.840183,0.73835,0.812335,0.790948,0.746,87.4,logs\coco\rtmpose_m_gt.log
+rtmpose_l_gt,E0_baseline_vs_rtmpose,rtmpose_l,RTMPose,256x192,gt,True,0.776907,0.936366,0.849687,0.751856,0.824353,0.802031,0.758,102.6,logs\coco\rtmpose_l_gt.log
+rtmpose_m_gt_noflip,E2_flip_test,rtmpose_m,RTMPose,256x192,gt,False,0.75888,0.926206,0.829908,0.73311,0.80447,0.785028,0.746,64.5,logs\coco\rtmpose_m_gt_noflip.log
+simcc_res50_gt_noflip,E2_flip_test,simcc_res50,SimCC (ResNet-50),256x192,gt,False,0.723766,0.914629,0.800886,0.700878,0.764748,0.760784,0.721,79.3,logs\coco\simcc_res50_gt_noflip.log
+rtmpose_t_det,E3_bbox_source,rtmpose_t,RTMPose,256x192,det,True,0.675011,0.877685,0.750709,0.648319,0.734111,0.719128,0.682,149.9,logs\coco\rtmpose_t_det.log
+rtmpose_m_det,E3_bbox_source,rtmpose_m,RTMPose,256x192,det,True,0.743596,0.897901,0.813441,0.709108,0.807234,0.782446,0.746,185.5,logs\coco\rtmpose_m_det.log
+hm_hrnet_w32_det,E3_bbox_source,hm_hrnet_w32,heatmap (HRNet),256x192,det,True,0.746208,0.905887,0.813426,0.71272,0.808061,0.788208,0.746,379.1,logs\coco\hm_hrnet_w32_det.log
+rtmpose_m_aic_256_gt,E1_resolution,rtmpose_m_aic_256,RTMPose,256x192,gt,True,0.78026,0.936646,0.849504,0.751992,0.824901,0.802849,0.758,106.4,logs\coco\rtmpose_m_aic_256_gt.log
+rtmpose_m_aic_384_gt,E1_resolution,rtmpose_m_aic_384,RTMPose,384x288,gt,True,0.789171,0.936466,0.851011,0.76024,0.840885,0.813571,0.77,171.1,logs\coco\rtmpose_m_aic_384_gt.log

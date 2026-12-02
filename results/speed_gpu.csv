@@ -1,0 +1,9 @@
+model,family,input,params_M,GFLOPs,latency_ms_mean,latency_ms_p95,fps_network,ref_ap,device,hardware
+hm_res50,heatmap (SimpleBaseline),256x192,34.0,5.45,5.78,6.65,173.1,0.718,cuda:0,NVIDIA GeForce RTX 3050 6GB Laptop GPU
+hm_hrnet_w32,heatmap (HRNet),256x192,28.54,7.69,32.15,43.84,31.1,0.746,cuda:0,NVIDIA GeForce RTX 3050 6GB Laptop GPU
+simcc_res50,SimCC (ResNet-50),256x192,36.75,5.5,6.56,10.36,152.4,0.721,cuda:0,NVIDIA GeForce RTX 3050 6GB Laptop GPU
+rtmpose_t,RTMPose,256x192,3.34,0.36,5.01,8.63,199.7,0.682,cuda:0,NVIDIA GeForce RTX 3050 6GB Laptop GPU
+rtmpose_s,RTMPose,256x192,5.47,0.68,5.31,6.42,188.2,0.716,cuda:0,NVIDIA GeForce RTX 3050 6GB Laptop GPU
+rtmpose_m,RTMPose,256x192,13.59,1.93,7.3,11.86,137.0,0.746,cuda:0,NVIDIA GeForce RTX 3050 6GB Laptop GPU
+rtmpose_l,RTMPose,256x192,27.66,4.16,9.23,15.85,108.3,0.758,cuda:0,NVIDIA GeForce RTX 3050 6GB Laptop GPU
+rtmpose_m_aic_384,RTMPose,384x288,13.72,4.33,6.57,9.31,152.1,0.77,cuda:0,NVIDIA GeForce RTX 3050 6GB Laptop GPU

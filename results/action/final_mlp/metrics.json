@@ -1,0 +1,67 @@
+{
+  "accuracy": 0.9544178008209117,
+  "macro_f1": 0.9529728244357333,
+  "per_class_f1": {
+    "standing": 0.9938718662952646,
+    "sitting": 0.9891196834817013,
+    "squatting": 0.9904559915164369,
+    "raising_hands": 0.8931506849315068,
+    "waving": 0.8982658959537573
+  },
+  "confusion": [
+    [
+      892,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      1000,
+      6,
+      6,
+      0
+    ],
+    [
+      0,
+      5,
+      934,
+      2,
+      0
+    ],
+    [
+      6,
+      0,
+      5,
+      815,
+      107
+    ],
+    [
+      0,
+      0,
+      0,
+      69,
+      777
+    ]
+  ],
+  "labels": [
+    "standing",
+    "sitting",
+    "squatting",
+    "raising_hands",
+    "waving"
+  ],
+  "n_samples": 4629,
+  "ms_per_window": 0.00273246472651388,
+  "split": "person",
+  "folds": 5,
+  "kpt_dir": "E:\\Hoctap\\HocKyIII\\TGMT\\btl\\rtmpose-action\\data\\keypoints\\rtmpose_m",
+  "model": "mlp",
+  "feature_set": "both",
+  "window": 16,
+  "stride": 4,
+  "filter": "oneeuro",
+  "kpt_thr": 0.3,
+  "name": "final_mlp"
+}

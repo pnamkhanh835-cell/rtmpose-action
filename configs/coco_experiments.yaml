@@ -1,0 +1,34 @@
+# COCO val2017 experiments. Each entry = one run of mmpose tools/test.py.
+#   model : key in configs/models.yaml
+#   bbox  : "gt"  -> ground-truth person boxes (isolates pose-estimation quality)
+#           "det" -> boxes from RTMDet (tools/gen_person_dets.py), i.e. the real top-down pipeline
+#   flip  : flip test on/off (test-time augmentation)
+#   group : used to build the result tables in the report
+#
+# IMPORTANT: the official RTMPose configs evaluate with GT boxes, while the HRNet / SimCC
+# configs evaluate with detected boxes (AP_H_56). We therefore ALWAYS set the bbox source
+# explicitly so that every comparison is fair.
+
+experiments:
+  # ---- E0: baseline vs new model (same GT boxes, flip on) ----
+  - {name: hm_res50_gt,        model: hm_res50,      bbox: gt,  flip: true,  group: E0_baseline_vs_rtmpose}
+  - {name: hm_hrnet_w32_gt,    model: hm_hrnet_w32,  bbox: gt,  flip: true,  group: E0_baseline_vs_rtmpose}
+  - {name: simcc_res50_gt,     model: simcc_res50,   bbox: gt,  flip: true,  group: E0_baseline_vs_rtmpose}
+  - {name: rtmpose_t_gt,       model: rtmpose_t,     bbox: gt,  flip: true,  group: E0_baseline_vs_rtmpose}
+  - {name: rtmpose_s_gt,       model: rtmpose_s,     bbox: gt,  flip: true,  group: E0_baseline_vs_rtmpose}
+  - {name: rtmpose_m_gt,       model: rtmpose_m,     bbox: gt,  flip: true,  group: E0_baseline_vs_rtmpose}
+  - {name: rtmpose_l_gt,       model: rtmpose_l,     bbox: gt,  flip: true,  group: E0_baseline_vs_rtmpose}
+
+  # ---- E1: input resolution (same model family + same training data) ----
+  - {name: rtmpose_m_aic_256_gt, model: rtmpose_m_aic_256, bbox: gt, flip: true, group: E1_resolution}
+  - {name: rtmpose_m_aic_384_gt, model: rtmpose_m_aic_384, bbox: gt, flip: true, group: E1_resolution}
+
+  # ---- E2: flip test on/off ----
+  - {name: rtmpose_m_gt_noflip,   model: rtmpose_m,   bbox: gt, flip: false, group: E2_flip_test}
+  - {name: simcc_res50_gt_noflip, model: simcc_res50, bbox: gt, flip: false, group: E2_flip_test}
+  - {name: hm_hrnet_w32_gt_noflip, model: hm_hrnet_w32, bbox: gt, flip: false, group: E2_flip_test}
+
+  # ---- E3: GT boxes vs detector boxes (effect of the detector in the top-down pipeline) ----
+  - {name: rtmpose_t_det,      model: rtmpose_t,     bbox: det, flip: true, group: E3_bbox_source}
+  - {name: rtmpose_m_det,      model: rtmpose_m,     bbox: det, flip: true, group: E3_bbox_source}
+  - {name: hm_hrnet_w32_det,   model: hm_hrnet_w32,  bbox: det, flip: true, group: E3_bbox_source}

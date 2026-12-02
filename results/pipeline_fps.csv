@@ -1,0 +1,10 @@
+pose,detector,det_interval,device,fps,total_ms,det_ms_avg,pose_ms_avg,kpt_drift_px_vs_interval1,frames
+rtmpose_t,rtmdet_nano_person,1,cuda:0,31.8,31.46,18.61,12.85,0.0,211
+rtmpose_t,rtmdet_nano_person,3,cuda:0,47.6,21.0,6.8,14.16,2.57,211
+rtmpose_t,rtmdet_nano_person,5,cuda:0,57.4,17.43,3.84,13.54,3.12,211
+rtmpose_s,rtmdet_nano_person,1,cuda:0,29.9,33.43,18.79,14.64,0.0,211
+rtmpose_s,rtmdet_nano_person,3,cuda:0,42.3,23.65,7.04,16.57,2.1,211
+rtmpose_s,rtmdet_nano_person,5,cuda:0,54.7,18.27,3.75,14.47,2.51,211
+rtmpose_m,rtmdet_nano_person,1,cuda:0,26.3,38.02,19.64,18.37,0.0,211
+rtmpose_m,rtmdet_nano_person,3,cuda:0,39.1,25.6,6.76,18.79,1.65,211
+rtmpose_m,rtmdet_nano_person,5,cuda:0,45.9,21.78,4.02,17.71,1.97,211

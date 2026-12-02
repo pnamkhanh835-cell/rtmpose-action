@@ -1,0 +1,8 @@
+filter,params,jitter_static,lag_dynamic,jitter_reduction_%
+none,,0.00744,0.0,0.0
+ema,alpha=0.7,0.00445,0.00392,40.2
+ema,alpha=0.5,0.00289,0.00761,61.2
+ema,alpha=0.3,0.00159,0.01417,78.6
+oneeuro,min_cutoff=1.0 beta=0.05,0.00186,0.00731,75.0
+oneeuro,min_cutoff=0.5 beta=0.05,0.00165,0.00793,77.8
+oneeuro,min_cutoff=1.0 beta=0.3,0.00321,0.00411,56.9

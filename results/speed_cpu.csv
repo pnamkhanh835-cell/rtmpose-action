@@ -1,0 +1,7 @@
+model,family,input,params_M,GFLOPs,latency_ms_mean,latency_ms_p95,fps_network,ref_ap,device,hardware
+rtmpose_t,RTMPose,256x192,3.34,0.36,19.83,22.27,50.4,0.682,cpu,"Intel64 Family 6 Model 191 Stepping 2, GenuineIntel"
+rtmpose_s,RTMPose,256x192,5.47,0.68,27.14,29.89,36.8,0.716,cpu,"Intel64 Family 6 Model 191 Stepping 2, GenuineIntel"
+rtmpose_m,RTMPose,256x192,13.59,1.93,45.37,48.47,22.0,0.746,cpu,"Intel64 Family 6 Model 191 Stepping 2, GenuineIntel"
+hm_res50,heatmap (SimpleBaseline),256x192,34.0,5.45,61.81,64.93,16.2,0.718,cpu,"Intel64 Family 6 Model 191 Stepping 2, GenuineIntel"
+hm_hrnet_w32,heatmap (HRNet),256x192,28.54,7.69,157.12,161.48,6.4,0.746,cpu,"Intel64 Family 6 Model 191 Stepping 2, GenuineIntel"
+simcc_res50,SimCC (ResNet-50),256x192,36.75,5.5,61.74,63.75,16.2,0.721,cpu,"Intel64 Family 6 Model 191 Stepping 2, GenuineIntel"
