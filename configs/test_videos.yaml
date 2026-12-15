@@ -1,0 +1,16 @@
+# Hard test clips (NOT used for training). expected = the action actually performed.
+# scenario = why the clip is hard. Used by tools/run_test_videos.py
+videos:
+  IMG_9885: {expected: sitting,   scenario: "Ngồi chính diện sau bàn, chân bị bàn che một phần"}
+  IMG_9887: {expected: sitting,   scenario: "Ngồi chính diện sau bàn, chân bị bàn che một phần"}
+  IMG_9888: {expected: sitting,   scenario: "Ngồi chính diện sau bàn, chân bị bàn che một phần"}
+  IMG_9890: {expected: sitting,   scenario: "Ngồi quay gần chính diện vào camera, không có bàn"}
+  IMG_9893: {expected: squatting, scenario: "Squat ở bối cảnh mới, góc chéo"}
+  IMG_9894: {expected: squatting, scenario: "Squat ở bối cảnh mới, góc chéo"}
+  IMG_9895: {expected: squatting, scenario: "Squat ở bối cảnh mới, góc chéo"}
+  IMG_9906: {expected: waving,    scenario: "Hai người trong khung hình, cùng giơ/vẫy một tay"}
+  IMG_9907: {expected: waving,    scenario: "Hai người trong khung hình, cùng giơ/vẫy một tay"}
+  IMG_9923: {expected: waving,    scenario: "Ngược sáng (cửa sổ phía sau), người đứng xa"}
+  IMG_9924: {expected: waving,    scenario: "Ngược sáng (cửa sổ phía sau), người đứng xa"}
+  IMG_9925: {expected: waving,    scenario: "Ngược sáng (cửa sổ phía sau), người đứng xa"}
+  IMG_9926: {expected: waving,    scenario: "Ngược sáng (cửa sổ phía sau), người đứng xa"}
