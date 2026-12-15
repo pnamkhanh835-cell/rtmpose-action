@@ -40,6 +40,7 @@ def main():
     ap.add_argument("--output", default=None, help="save annotated video")
     ap.add_argument("--save-kpts", default=None, help="save main-person keypoints to .npz")
     ap.add_argument("--max-frames", type=int, default=0)
+    ap.add_argument("--display-height", type=int, default=860, help="resize the preview window to this height")
     args = ap.parse_args()
 
     clf = None
@@ -56,6 +57,7 @@ def main():
     if not cap.isOpened():
         raise SystemExit(f"cannot open {args.input}")
     fps_in = cap.get(cv2.CAP_PROP_FPS) or 30.0
+    print(f"opened {args.input}: {int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))}x{int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))} @ {fps_in:.1f} fps", flush=True)
     est = PoseEstimator(args.pose, args.det, device=args.device, det_interval=args.det_interval,
                         kpt_thr=args.kpt_thr)
     flt = build_filter(args.filter, fps=fps_in)
@@ -114,7 +116,11 @@ def main():
                 writer = cv2.VideoWriter(args.output, cv2.VideoWriter_fourcc(*"mp4v"), fps_in, (w, h))
             writer.write(frame)
         if args.show:
-            cv2.imshow("RTMPose action demo", frame)
+            view = frame
+            if args.display_height and frame.shape[0] > args.display_height:
+                sc = args.display_height / frame.shape[0]
+                view = cv2.resize(frame, (int(frame.shape[1] * sc), args.display_height))
+            cv2.imshow("RTMPose action demo", view)
             if cv2.waitKey(1) & 0xFF == ord("q"):
                 break
         n += 1
